@@ -1,0 +1,7 @@
+﻿{
+    "version":  "2.0.2",
+    "installer_url":  "https://haru3259.github.io/BedrockInventoryEditor/downloads/BedrockInventoryEditor_Setup_v2.0.2.exe",
+    "sha256":  "52cd7adbddaf8e384d46f91579566c1d0f8de77f83f5dfeac4710ce4cc474e89",
+    "notes":  "GitHub Pages based auto updater.",
+    "page_url":  "https://haru3259.github.io/BedrockInventoryEditor"
+}

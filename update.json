@@ -1,7 +1,6 @@
 ﻿{
-    "version":  "2.0.3",
-    "installer_url":  "https://haru3259.github.io/BedrockInventoryEditor/downloads/BedrockInventoryEditor_Setup_v2.0.3.exe",
-    "sha256":  "e09d2a3f861f27fffc6f756de0647f1f841a45c811c97d9f30aab2bc98478911",
-    "notes":  "GitHub Pages only updater. Removed offline local updater.",
-    "page_url":  "https://haru3259.github.io/BedrockInventoryEditor"
+    "version":  "2.0.5",
+    "package_url":  "https://haru3259.github.io/BedrockInventoryEditor/updates/BedrockInventoryEditor_Update_v2.0.5.zip",
+    "sha256":  "34d172214ed54bf68e69f1b1a0b99a66406ce63e737d60d136011b45ffebe6e3",
+    "notes":  "設定画面に通常アンインストールと完全アンインストールを追加しました。"
 }

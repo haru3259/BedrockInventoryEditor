@@ -1,6 +1,6 @@
 ﻿{
-    "version":  "2.0.5",
-    "package_url":  "https://haru3259.github.io/BedrockInventoryEditor/updates/BedrockInventoryEditor_Update_v2.0.5.zip",
-    "sha256":  "34d172214ed54bf68e69f1b1a0b99a66406ce63e737d60d136011b45ffebe6e3",
-    "notes":  "設定画面に通常アンインストールと完全アンインストールを追加しました。"
+    "version":  "2.0.6",
+    "package_url":  "https://haru3259.github.io/BedrockInventoryEditor/updates/BedrockInventoryEditor_Update_v2.0.6.zip",
+    "sha256":  "b19d2301d3b9f9f56f7b7d7e1130a7c254473035ad27ff1c5d48e634234a8f1e",
+    "notes":  "更新・アンインストール・完全アンインストールに進捗ポップアップを追加しました。"
 }
